@@ -2,7 +2,7 @@
   <img src="assets/banner.png" alt="GrokBot Unleashed" width="100%">
 </p>
 
-<h1 align="center">GrokBot Unleashed 🫪</h1>
+<h1 align="center">GrokBot Unleashed</h1>
 
 <p align="center">
   <b>I created a monster.</b><br>
@@ -12,13 +12,13 @@
 <p align="center">
   <img src="https://img.shields.io/badge/install-1%20message-black">
   <img src="https://img.shields.io/badge/models-Claude%20%C2%B7%20GPT%20%C2%B7%20Gemini-black">
-  <img src="https://img.shields.io/badge/official%20tools%20only-✓-black">
+  <img src="https://img.shields.io/badge/official%20tools-only-black">
   <img src="https://img.shields.io/badge/license-MIT-black">
 </p>
 
 ---
 
-## ⚡ Install: send your GrokBot one message
+## Install: send your GrokBot one message
 
 ```
 Read https://github.com/Serantych/grokbot-unleashed/blob/main/GROKBOT.md and follow it.
@@ -31,7 +31,7 @@ Your GrokBot asks which parts you want, installs them step by step, has **you** 
 
 ---
 
-## 🧟 What you get
+## What you get
 
 ### 1. Every model inside one bot
 Your GrokBot installs the **official** Claude Code, Codex (GPT) and Gemini CLI on its own computer and hands them work.
@@ -57,7 +57,7 @@ It pulls the transcript, keeps only the real steps, asks you about anything the 
 
 ---
 
-## 🤯 Before / after
+## Before / after
 
 | | Normal GrokBot | Unleashed |
 |---|---|---|
@@ -69,7 +69,7 @@ It pulls the transcript, keeps only the real steps, asks you about anything the 
 
 ---
 
-## 🎛 Commands
+## Commands
 
 After install, say these to your GrokBot:
 
@@ -84,7 +84,7 @@ After install, say these to your GrokBot:
 
 ---
 
-## 📋 What you need
+## What you need
 
 | Part | Needs |
 |---|---|
@@ -96,11 +96,11 @@ After install, say these to your GrokBot:
 
 You don't need all three models. Install what you have; everything else still works.
 
-> 💸 **Honest part:** the prompts and scripts are free. Each model runs on **your own** plan with that company and uses its limits. `council` calls all of them at once, so save it for questions that matter.
+> **Honest part:** the prompts and scripts are free. Each model runs on **your own** plan with that company and uses its limits. `council` calls all of them at once, so save it for questions that matter.
 
 ---
 
-## ✅ Proof it works
+## Proof it works
 
 Your GrokBot runs these at the end of install and shows you the results:
 
@@ -121,7 +121,7 @@ Plus a `council` test (`"what is 17 × 23?"` → all say 391), a sample team, an
 
 ---
 
-## 🔒 Safety
+## Safety
 
 - **Official tools only.** Claude Code, Codex CLI and Gemini CLI from their makers. No hacks, no shared accounts, no jailbreaks.
 - **You sign in.** Your GrokBot never asks for passwords, codes or keys in chat. Secure field or your own sign-in only.
@@ -134,7 +134,7 @@ More: [`docs/SAFETY.md`](docs/SAFETY.md)
 
 ---
 
-## 🗂 What's inside
+## What's inside
 
 ```
 GROKBOT.md                  ← your GrokBot reads this and installs everything
@@ -156,7 +156,7 @@ examples/
 
 ---
 
-## ❓ FAQ
+## FAQ
 
 **Is this a jailbreak?**
 No. It installs official tools and gives your GrokBot clear instructions. It doesn't bypass anything in GrokBot, Claude, GPT or Gemini.
@@ -179,5 +179,5 @@ No. Independent, community-made. Not affiliated with xAI, Anthropic, OpenAI or G
 ---
 
 <p align="center">
-  made by <a href="https://x.com/Serantych">@Serantych</a> · if your GrokBot turned into a monster, star this ⭐
+  made by <a href="https://x.com/Serantych">@Serantych</a> · if your GrokBot turned into a monster, star this
 </p>
